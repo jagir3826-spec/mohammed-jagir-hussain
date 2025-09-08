@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)file:///C:/Users/DLRCL6/Desktop/dinakaran/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A MOHAMMED JAGIR HUSSAIN</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00bcd4;
+    }
+
+    section {
+      padding: 80px 40px;
+    }
+
+    .home {
+      background: #00bcd4;
+      color: white;
+      text-align: center;
+      padding-top: 120px;
+      padding-bottom: 120px;
+    }
+
+    .home h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .home p {
+      font-size: 20px;
+    }
+
+    .about,
+    .projects,
+    .contact {
+      background: white;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #00bcd4;
+    }
+
+    .projects-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #f0f0f0;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+    }
+
+    .contact input,
+    .contact textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .contact button {
+      background: #00bcd4;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .contact button:hover {
+      background: #0097a7;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>A MOHAMMED JAGIR HUSSAIN</h1>
+    <nav>
+      <ul>
+        <li><a href="file:///C:/Users/DLRCL6/Desktop/dinakaran/index.html#home">Home</a></li>
+        <li><a href="file:///C:/Users/DLRCL6/Desktop/dinakaran/index.html#about">About</a></li>
+        <li><a href="file:///C:/Users/DLRCL6/Desktop/dinakaran/index.html#projects">Registration</a></li>
+        <li><a href="file:///C:/Users/DLRCL6/Desktop/dinakaran/index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <h2>Hello, I'm [A MOHAMMED JAGIR HUSSAIN]</h2>
+    <p>Frontend Developer | JavaScript Enthusiast</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>I am a passionate web developer with experience in building modern web applications using HTML, CSS, JavaScript, and more. I enjoy creating clean, responsive designs and learning new technologies.</p>
+  </section>
+
+  <!-- REGISTRATION (Previously Projects) -->
+  <section id="projects" class="projects">
+    <h2 class="section-title">Registration Info</h2>
+    <div class="projects-list">
+      <div class="project">
+        <h3>Registration No.</h3>
+        <p>ABC12345678</p>
+      </div>
+      <div class="project">
+        <h3>Phone Number</h3>
+        <p>+91-9994055247</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form onsubmit="return submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required="">
+      <input type="email" id="email" placeholder="Your Email" required="">
+      <input type="tel" id="phone" placeholder="Your Phone Number" required="">
+      <textarea id="message" placeholder="Your Message" rows="5" required=""></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 A MOHAMMED JAGIR HUSSAIN. All rights reserved.</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (name && email && phone && message) {
+        alert("Thank you, " + name + "! Your message has been sent.");
+        document.getElementById('name').value = "";
+        document.getElementById('email').value = "";
+        document.getElementById('phone').value = "";
+        document.getElementById('message').value = "";
+      } else {
+        alert("Please fill out all fields.");
+      }
+    }
+  </script>
+
+
+
+</body></html>
